@@ -1,0 +1,9 @@
+/build/
+/build-host/
+/sdkconfig
+/sdkconfig.old
+/managed_components/
+/dependencies.lock
+/example/firmware/build/
+/example/firmware/sdkconfig
+/example/firmware/sdkconfig.old
